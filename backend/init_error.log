@@ -1,0 +1,17 @@
+ImportError: No module named 'nunchaku'
+Traceback (most recent call last):
+  File "C:\Users\youce\Desktop\FrostForge\backend\services.py", line 33, in initialize
+    from worldgen import WorldGen as _WorldGen
+  File "C:\Users\youce\Desktop\FrostForge\WorldGen\src\worldgen\__init__.py", line 9, in <module>
+    raise e
+  File "C:\Users\youce\Desktop\FrostForge\WorldGen\src\worldgen\__init__.py", line 5, in <module>
+    from .worldgen import WorldGen
+  File "C:\Users\youce\Desktop\FrostForge\WorldGen\src\worldgen\worldgen.py", line 15, in <module>
+    from .pano_gen import build_pano_gen_model, gen_pano_image, build_pano_fill_model, gen_pano_fill_image
+  File "C:\Users\youce\Desktop\FrostForge\WorldGen\src\worldgen\pano_gen.py", line 6, in <module>
+    from .models.flux_pano_gen_pipeline import FluxPipeline
+  File "C:\Users\youce\Desktop\FrostForge\WorldGen\src\worldgen\models\flux_pano_gen_pipeline.py", line 57, in <module>
+    from worldgen.utils.lora_utils import load_and_fix_lora
+  File "C:\Users\youce\Desktop\FrostForge\WorldGen\src\worldgen\utils\lora_utils.py", line 4, in <module>
+    from nunchaku.lora.flux.compose import compose_lora
+ModuleNotFoundError: No module named 'nunchaku'

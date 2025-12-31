@@ -1,0 +1,23 @@
+fastapi>=0.110.0
+uvicorn>=0.27.0
+python-multipart
+# WorldGen Dependencies
+open3d>=0.18.0
+trimesh>=4.0.0
+diffusers>=0.20.0
+transformers>=4.30.0
+einops
+scikit-image
+accelerate
+pillow
+sentencepiece
+peft
+torch>=2.4.0
+opencv-python-headless<4.10.0 # Pinning to match numpy < 2 requirement
+scipy
+viser>=0.2.0
+plyfile
+py360convert
+torchvision>=0.19.0
+numpy<2.0.0 # Pinning to avoid conflicts with pandas/streamlit in user env
+./vendor/UniK3D # Installing local patched version
